@@ -17,6 +17,8 @@ Feedback — the ratings folded into the model's steering, `/ratings`, and
 
 ## Install
 
+Runs on DSH `>=0.2.2-rc.5 <0.3.0` (declared as `engines.dsh`).
+
 ```sh
 dsh plugin --profile web add /path/to/plugin/rules
 ```

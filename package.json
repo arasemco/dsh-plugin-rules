@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-rules",
   "description": "The operator's standing rules, carried in the runtime context of every prompt of a Session",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -22,7 +22,7 @@
     }
   },
   "engines": {
-    "dsh": "0.2.2-rc.1"
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
   },
   "license": "MIT"
 }
